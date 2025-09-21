@@ -1,0 +1,10 @@
+.comments-list {
+  margin-top: 1rem;
+}
+
+.no-comments {
+  text-align: center;
+  color: #64748b;
+  font-style: italic;
+  padding: 2rem;
+}
